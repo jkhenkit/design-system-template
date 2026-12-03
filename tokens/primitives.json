@@ -1,0 +1,527 @@
+{
+  "color": {
+    "neutral": {
+      "$description": "Gris légèrement teintés de violet : textes, fonds, bordures",
+      "0": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "50": {
+        "$type": "color",
+        "$value": "#F8F8FF"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#F0F0F9"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#E2E2EB"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#CBCBD4"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#A8A8B1"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#84848C"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#66676E"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#4D4E55"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#34353B"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#1D1D24"
+      },
+      "1000": {
+        "$type": "color",
+        "$value": "#0E0E13"
+      }
+    },
+    "violet": {
+      "$description": "Couleur de marque Agora",
+      "50": {
+        "$type": "color",
+        "$value": "#F7F5FF"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#EDEAFE"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#DBD5FF"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#C3B7FE"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#A992FF"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#9267FF"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#7C47EB"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#6532C6"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#4E229E"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#371673"
+      }
+    },
+    "coral": {
+      "$description": "Couleur d'accent (illustrations, mises en avant)",
+      "50": {
+        "$type": "color",
+        "$value": "#FEF4F2"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#FEE7E1"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#FFCEC0"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#FFAA93"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#FA7C5A"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#E6532A"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#C83908"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#A32C02"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#7E2001"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#5C1400"
+      }
+    },
+    "green": {
+      "$description": "Succès",
+      "50": {
+        "$type": "color",
+        "$value": "#F1F9F3"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#E1F2E5"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#C2E5CA"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#95D4A5"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#5BBE7B"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#1AA557"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#048A45"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#036F37"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#025529"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#023D1B"
+      }
+    },
+    "amber": {
+      "$description": "Avertissement",
+      "50": {
+        "$type": "color",
+        "$value": "#FDF6ED"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#F9EADA"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#F2D5B3"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#EAB87A"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#DD9525"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#BC7B09"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#9D6501"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#7F5102"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#613E03"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#462B00"
+      }
+    },
+    "red": {
+      "$description": "Erreur et danger",
+      "50": {
+        "$type": "color",
+        "$value": "#FEF4F3"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#FFE6E4"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#FFCDC8"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#FEA8A2"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#FE7571"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#ED4549"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#CF2833"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#AC0F22"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#870316"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#63000D"
+      }
+    },
+    "blue": {
+      "$description": "Information",
+      "50": {
+        "$type": "color",
+        "$value": "#F3F7FE"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#E3EEFE"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#C5DDFF"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#9DC5FE"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#6BA7FF"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#3C88F5"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#246FD8"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#1258B5"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#064290"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#032E69"
+      }
+    }
+  },
+  "spacing": {
+    "$description": "Espacements (100 = 1rem = 16px). Pour les marges, les paddings et les gaps.",
+    "0": {
+      "$type": "dimension",
+      "$value": "0rem"
+    },
+    "025": {
+      "$type": "dimension",
+      "$value": "0.25rem"
+    },
+    "050": {
+      "$type": "dimension",
+      "$value": "0.5rem"
+    },
+    "075": {
+      "$type": "dimension",
+      "$value": "0.75rem"
+    },
+    "100": {
+      "$type": "dimension",
+      "$value": "1rem"
+    },
+    "150": {
+      "$type": "dimension",
+      "$value": "1.5rem"
+    },
+    "200": {
+      "$type": "dimension",
+      "$value": "2rem"
+    },
+    "300": {
+      "$type": "dimension",
+      "$value": "3rem"
+    },
+    "400": {
+      "$type": "dimension",
+      "$value": "4rem"
+    }
+  },
+  "sizing": {
+    "$description": "Tailles fixes d'éléments (hauteur d'un bouton, d'une icône…).",
+    "100": {
+      "$type": "dimension",
+      "$value": "1rem"
+    },
+    "125": {
+      "$type": "dimension",
+      "$value": "1.25rem"
+    },
+    "150": {
+      "$type": "dimension",
+      "$value": "1.5rem"
+    },
+    "200": {
+      "$type": "dimension",
+      "$value": "2rem"
+    },
+    "250": {
+      "$type": "dimension",
+      "$value": "2.5rem"
+    },
+    "300": {
+      "$type": "dimension",
+      "$value": "3rem"
+    }
+  },
+  "radius": {
+    "$description": "Arrondis des angles.",
+    "0": {
+      "$type": "dimension",
+      "$value": "0rem"
+    },
+    "050": {
+      "$type": "dimension",
+      "$value": "0.25rem"
+    },
+    "100": {
+      "$type": "dimension",
+      "$value": "0.5rem"
+    },
+    "150": {
+      "$type": "dimension",
+      "$value": "0.75rem"
+    },
+    "200": {
+      "$type": "dimension",
+      "$value": "1rem"
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": "999rem"
+    }
+  },
+  "border-width": {
+    "100": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "200": {
+      "$type": "dimension",
+      "$value": "2px"
+    }
+  },
+  "font": {
+    "family": {
+      "base": {
+        "$type": "fontFamily",
+        "$value": ["Inter", "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif"]
+      },
+      "mono": {
+        "$type": "fontFamily",
+        "$value": ["JetBrains Mono", "ui-monospace", "SFMono-Regular", "Menlo", "monospace"]
+      }
+    },
+    "size": {
+      "$description": "Tailles de police (100 = 1rem = 16px).",
+      "075": {
+        "$type": "dimension",
+        "$value": "0.75rem"
+      },
+      "087": {
+        "$type": "dimension",
+        "$value": "0.875rem"
+      },
+      "100": {
+        "$type": "dimension",
+        "$value": "1rem"
+      },
+      "112": {
+        "$type": "dimension",
+        "$value": "1.125rem"
+      },
+      "125": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      },
+      "150": {
+        "$type": "dimension",
+        "$value": "1.5rem"
+      },
+      "200": {
+        "$type": "dimension",
+        "$value": "2rem"
+      },
+      "250": {
+        "$type": "dimension",
+        "$value": "2.5rem"
+      }
+    },
+    "weight": {
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": 500
+      },
+      "semibold": {
+        "$type": "fontWeight",
+        "$value": 600
+      },
+      "bold": {
+        "$type": "fontWeight",
+        "$value": 700
+      }
+    },
+    "line-height": {
+      "tight": {
+        "$type": "number",
+        "$value": 1.2
+      },
+      "snug": {
+        "$type": "number",
+        "$value": 1.35
+      },
+      "normal": {
+        "$type": "number",
+        "$value": 1.5
+      }
+    }
+  },
+  "shadow": {
+    "100": {
+      "$type": "shadow",
+      "$value": {
+        "color": "#0E0E1314",
+        "offsetX": "0rem",
+        "offsetY": "0.0625rem",
+        "blur": "0.125rem",
+        "spread": "0rem"
+      }
+    },
+    "200": {
+      "$type": "shadow",
+      "$value": {
+        "color": "#0E0E131F",
+        "offsetX": "0rem",
+        "offsetY": "0.25rem",
+        "blur": "0.75rem",
+        "spread": "0rem"
+      }
+    }
+  },
+  "duration": {
+    "fast": {
+      "$type": "duration",
+      "$value": "120ms"
+    },
+    "normal": {
+      "$type": "duration",
+      "$value": "200ms"
+    }
+  }
+}

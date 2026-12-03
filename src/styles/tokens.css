@@ -1,0 +1,236 @@
+/**
+ * Fichier généré par scripts/build-tokens.mjs — ne pas modifier à la main.
+ * Modifiez les fichiers du dossier tokens/ puis lancez : npm run tokens
+ */
+
+/* Primitives + thème clair (par défaut) */
+:root {
+  color-scheme: light;
+  --ds-color-neutral-0: #ffffff;
+  --ds-color-neutral-50: #f8f8ff;
+  --ds-color-neutral-100: #f0f0f9;
+  --ds-color-neutral-200: #e2e2eb;
+  --ds-color-neutral-300: #cbcbd4;
+  --ds-color-neutral-400: #a8a8b1;
+  --ds-color-neutral-500: #84848c;
+  --ds-color-neutral-600: #66676e;
+  --ds-color-neutral-700: #4d4e55;
+  --ds-color-neutral-800: #34353b;
+  --ds-color-neutral-900: #1d1d24;
+  --ds-color-neutral-1000: #0e0e13;
+  --ds-color-violet-50: #f7f5ff;
+  --ds-color-violet-100: #edeafe;
+  --ds-color-violet-200: #dbd5ff;
+  --ds-color-violet-300: #c3b7fe;
+  --ds-color-violet-400: #a992ff;
+  --ds-color-violet-500: #9267ff;
+  --ds-color-violet-600: #7c47eb;
+  --ds-color-violet-700: #6532c6;
+  --ds-color-violet-800: #4e229e;
+  --ds-color-violet-900: #371673;
+  --ds-color-coral-50: #fef4f2;
+  --ds-color-coral-100: #fee7e1;
+  --ds-color-coral-200: #ffcec0;
+  --ds-color-coral-300: #ffaa93;
+  --ds-color-coral-400: #fa7c5a;
+  --ds-color-coral-500: #e6532a;
+  --ds-color-coral-600: #c83908;
+  --ds-color-coral-700: #a32c02;
+  --ds-color-coral-800: #7e2001;
+  --ds-color-coral-900: #5c1400;
+  --ds-color-green-50: #f1f9f3;
+  --ds-color-green-100: #e1f2e5;
+  --ds-color-green-200: #c2e5ca;
+  --ds-color-green-300: #95d4a5;
+  --ds-color-green-400: #5bbe7b;
+  --ds-color-green-500: #1aa557;
+  --ds-color-green-600: #048a45;
+  --ds-color-green-700: #036f37;
+  --ds-color-green-800: #025529;
+  --ds-color-green-900: #023d1b;
+  --ds-color-amber-50: #fdf6ed;
+  --ds-color-amber-100: #f9eada;
+  --ds-color-amber-200: #f2d5b3;
+  --ds-color-amber-300: #eab87a;
+  --ds-color-amber-400: #dd9525;
+  --ds-color-amber-500: #bc7b09;
+  --ds-color-amber-600: #9d6501;
+  --ds-color-amber-700: #7f5102;
+  --ds-color-amber-800: #613e03;
+  --ds-color-amber-900: #462b00;
+  --ds-color-red-50: #fef4f3;
+  --ds-color-red-100: #ffe6e4;
+  --ds-color-red-200: #ffcdc8;
+  --ds-color-red-300: #fea8a2;
+  --ds-color-red-400: #fe7571;
+  --ds-color-red-500: #ed4549;
+  --ds-color-red-600: #cf2833;
+  --ds-color-red-700: #ac0f22;
+  --ds-color-red-800: #870316;
+  --ds-color-red-900: #63000d;
+  --ds-color-blue-50: #f3f7fe;
+  --ds-color-blue-100: #e3eefe;
+  --ds-color-blue-200: #c5ddff;
+  --ds-color-blue-300: #9dc5fe;
+  --ds-color-blue-400: #6ba7ff;
+  --ds-color-blue-500: #3c88f5;
+  --ds-color-blue-600: #246fd8;
+  --ds-color-blue-700: #1258b5;
+  --ds-color-blue-800: #064290;
+  --ds-color-blue-900: #032e69;
+  --ds-spacing-0: 0rem;
+  --ds-spacing-100: 1rem;
+  --ds-spacing-150: 1.5rem;
+  --ds-spacing-200: 2rem;
+  --ds-spacing-300: 3rem;
+  --ds-spacing-400: 4rem;
+  --ds-spacing-025: 0.25rem;
+  --ds-spacing-050: 0.5rem;
+  --ds-spacing-075: 0.75rem;
+  --ds-sizing-100: 1rem;
+  --ds-sizing-125: 1.25rem;
+  --ds-sizing-150: 1.5rem;
+  --ds-sizing-200: 2rem;
+  --ds-sizing-250: 2.5rem;
+  --ds-sizing-300: 3rem;
+  --ds-radius-0: 0rem;
+  --ds-radius-100: 0.5rem;
+  --ds-radius-150: 0.75rem;
+  --ds-radius-200: 1rem;
+  --ds-radius-050: 0.25rem;
+  --ds-radius-full: 999rem;
+  --ds-border-width-100: 1px;
+  --ds-border-width-200: 2px;
+  --ds-font-family-base: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ds-font-family-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ds-font-size-100: 1rem;
+  --ds-font-size-112: 1.125rem;
+  --ds-font-size-125: 1.25rem;
+  --ds-font-size-150: 1.5rem;
+  --ds-font-size-200: 2rem;
+  --ds-font-size-250: 2.5rem;
+  --ds-font-size-075: 0.75rem;
+  --ds-font-size-087: 0.875rem;
+  --ds-font-weight-regular: 400;
+  --ds-font-weight-medium: 500;
+  --ds-font-weight-semibold: 600;
+  --ds-font-weight-bold: 700;
+  --ds-font-line-height-tight: 1.2;
+  --ds-font-line-height-snug: 1.35;
+  --ds-font-line-height-normal: 1.5;
+  --ds-shadow-100: 0rem 0.0625rem 0.125rem 0rem #0E0E1314;
+  --ds-shadow-200: 0rem 0.25rem 0.75rem 0rem #0E0E131F;
+  --ds-duration-fast: 0.12s;
+  --ds-duration-normal: 0.2s;
+  --ds-color-background-default: var(--ds-color-neutral-0); /** Fond principal de la page */
+  --ds-color-background-subtle: var(--ds-color-neutral-50); /** Fond légèrement teinté (zones secondaires) */
+  --ds-color-background-muted: var(--ds-color-neutral-100); /** Fond discret (chip neutre, éléments inactifs) */
+  --ds-color-background-inverse: var(--ds-color-neutral-900); /** Fond inversé (bandeau sombre) */
+  --ds-color-background-brand: var(--ds-color-violet-600); /** Action principale */
+  --ds-color-background-brand-hover: var(--ds-color-violet-700);
+  --ds-color-background-brand-active: var(--ds-color-violet-800);
+  --ds-color-background-brand-subtle: var(--ds-color-violet-50); /** Survol des actions secondaires */
+  --ds-color-background-danger: var(--ds-color-red-600); /** Action destructrice */
+  --ds-color-background-danger-hover: var(--ds-color-red-700);
+  --ds-color-background-info-subtle: var(--ds-color-blue-50);
+  --ds-color-background-success-subtle: var(--ds-color-green-50);
+  --ds-color-background-warning-subtle: var(--ds-color-amber-50);
+  --ds-color-background-danger-subtle: var(--ds-color-red-50);
+  --ds-color-background-disabled: var(--ds-color-neutral-100);
+  --ds-color-text-default: var(--ds-color-neutral-900);
+  --ds-color-text-subtle: var(--ds-color-neutral-600); /** Texte secondaire, contraste ≥ 4.5:1 */
+  --ds-color-text-disabled: var(--ds-color-neutral-400);
+  --ds-color-text-inverse: var(--ds-color-neutral-0);
+  --ds-color-text-on-brand: var(--ds-color-neutral-0); /** Texte posé sur un fond de marque ou de danger */
+  --ds-color-text-brand: var(--ds-color-violet-600);
+  --ds-color-text-info: var(--ds-color-blue-700);
+  --ds-color-text-success: var(--ds-color-green-700);
+  --ds-color-text-warning: var(--ds-color-amber-700);
+  --ds-color-text-danger: var(--ds-color-red-700);
+  --ds-color-border-default: var(--ds-color-neutral-200); /** Séparateurs décoratifs */
+  --ds-color-border-strong: var(--ds-color-neutral-500); /** Bordure de champ, contraste ≥ 3:1 */
+  --ds-color-border-brand: var(--ds-color-violet-600);
+  --ds-color-border-focus: var(--ds-color-violet-500); /** Anneau de focus clavier */
+  --ds-color-border-info: var(--ds-color-blue-600);
+  --ds-color-border-success: var(--ds-color-green-600);
+  --ds-color-border-warning: var(--ds-color-amber-600);
+  --ds-color-border-danger: var(--ds-color-red-600);
+}
+
+/* Thème sombre, activé explicitement : <html data-theme="dark"> */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --ds-color-background-default: var(--ds-color-neutral-1000);
+  --ds-color-background-subtle: var(--ds-color-neutral-900);
+  --ds-color-background-muted: var(--ds-color-neutral-800);
+  --ds-color-background-inverse: var(--ds-color-neutral-50);
+  --ds-color-background-brand: var(--ds-color-violet-400);
+  --ds-color-background-brand-hover: var(--ds-color-violet-300);
+  --ds-color-background-brand-active: var(--ds-color-violet-200);
+  --ds-color-background-brand-subtle: var(--ds-color-violet-900);
+  --ds-color-background-danger: var(--ds-color-red-400);
+  --ds-color-background-danger-hover: var(--ds-color-red-300);
+  --ds-color-background-info-subtle: var(--ds-color-blue-900);
+  --ds-color-background-success-subtle: var(--ds-color-green-900);
+  --ds-color-background-warning-subtle: var(--ds-color-amber-900);
+  --ds-color-background-danger-subtle: var(--ds-color-red-900);
+  --ds-color-background-disabled: var(--ds-color-neutral-800);
+  --ds-color-text-default: var(--ds-color-neutral-50);
+  --ds-color-text-subtle: var(--ds-color-neutral-300);
+  --ds-color-text-disabled: var(--ds-color-neutral-600);
+  --ds-color-text-inverse: var(--ds-color-neutral-900);
+  --ds-color-text-on-brand: var(--ds-color-neutral-1000);
+  --ds-color-text-brand: var(--ds-color-violet-300);
+  --ds-color-text-info: var(--ds-color-blue-200);
+  --ds-color-text-success: var(--ds-color-green-200);
+  --ds-color-text-warning: var(--ds-color-amber-200);
+  --ds-color-text-danger: var(--ds-color-red-200);
+  --ds-color-border-default: var(--ds-color-neutral-700);
+  --ds-color-border-strong: var(--ds-color-neutral-400);
+  --ds-color-border-brand: var(--ds-color-violet-400);
+  --ds-color-border-focus: var(--ds-color-violet-300);
+  --ds-color-border-info: var(--ds-color-blue-400);
+  --ds-color-border-success: var(--ds-color-green-400);
+  --ds-color-border-warning: var(--ds-color-amber-400);
+  --ds-color-border-danger: var(--ds-color-red-400);
+}
+
+/* Thème sombre automatique si l'utilisateur le préfère et n'a pas forcé le clair */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --ds-color-background-default: var(--ds-color-neutral-1000);
+    --ds-color-background-subtle: var(--ds-color-neutral-900);
+    --ds-color-background-muted: var(--ds-color-neutral-800);
+    --ds-color-background-inverse: var(--ds-color-neutral-50);
+    --ds-color-background-brand: var(--ds-color-violet-400);
+    --ds-color-background-brand-hover: var(--ds-color-violet-300);
+    --ds-color-background-brand-active: var(--ds-color-violet-200);
+    --ds-color-background-brand-subtle: var(--ds-color-violet-900);
+    --ds-color-background-danger: var(--ds-color-red-400);
+    --ds-color-background-danger-hover: var(--ds-color-red-300);
+    --ds-color-background-info-subtle: var(--ds-color-blue-900);
+    --ds-color-background-success-subtle: var(--ds-color-green-900);
+    --ds-color-background-warning-subtle: var(--ds-color-amber-900);
+    --ds-color-background-danger-subtle: var(--ds-color-red-900);
+    --ds-color-background-disabled: var(--ds-color-neutral-800);
+    --ds-color-text-default: var(--ds-color-neutral-50);
+    --ds-color-text-subtle: var(--ds-color-neutral-300);
+    --ds-color-text-disabled: var(--ds-color-neutral-600);
+    --ds-color-text-inverse: var(--ds-color-neutral-900);
+    --ds-color-text-on-brand: var(--ds-color-neutral-1000);
+    --ds-color-text-brand: var(--ds-color-violet-300);
+    --ds-color-text-info: var(--ds-color-blue-200);
+    --ds-color-text-success: var(--ds-color-green-200);
+    --ds-color-text-warning: var(--ds-color-amber-200);
+    --ds-color-text-danger: var(--ds-color-red-200);
+    --ds-color-border-default: var(--ds-color-neutral-700);
+    --ds-color-border-strong: var(--ds-color-neutral-400);
+    --ds-color-border-brand: var(--ds-color-violet-400);
+    --ds-color-border-focus: var(--ds-color-violet-300);
+    --ds-color-border-info: var(--ds-color-blue-400);
+    --ds-color-border-success: var(--ds-color-green-400);
+    --ds-color-border-warning: var(--ds-color-amber-400);
+    --ds-color-border-danger: var(--ds-color-red-400);
+  }
+}

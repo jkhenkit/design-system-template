@@ -1,0 +1,14 @@
+/* Button — TODO TP 1, étape 4
+   Reproduisez le bouton de la maquette Figma en n'utilisant QUE des tokens : var(--ds-…).
+   Le linter (npm run lint:css) refuse les couleurs et les tailles écrites en dur.
+
+   Classes attendues :
+   .ds-button                                     styles communs : forme, typo, focus, état désactivé
+   .ds-button--primary | --secondary | --tertiary | --danger
+   .ds-button--sm | --md | --lg
+   .ds-button--full                               pleine largeur
+
+   Astuce : la liste des tokens est dans Storybook, page « Fondations ». */
+.ds-button {
+  cursor: pointer;
+}

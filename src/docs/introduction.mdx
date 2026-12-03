@@ -1,0 +1,62 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Introduction" />
+
+# Agora DS
+
+Le design system de l'application **Agora**, l'agenda des événements étudiants.
+Il rassemble les **tokens**, le **CSS** et les **composants React** qui permettent de
+construire toutes les interfaces d'Agora de façon cohérente et accessible.
+
+> Personnalisez cette page : nom de votre design system, auteur, lien vers la maquette Figma.
+
+## Principes
+
+1. **Accessible** : chaque composant s'utilise au clavier, avec un lecteur d'écran, et respecte les contrastes.
+2. **Cohérent** : aucune valeur en dur, tout passe par les tokens.
+3. **Documenté** : chaque composant a ses stories et sa documentation.
+4. **HTML natif d'abord** : un bouton est un `<button>`, un titre est un `<h1>`…`<h6>`.
+
+## Utiliser le design system dans une application
+
+```bash
+npm install @votre-pseudo/agora-ds
+```
+
+```tsx
+import '@votre-pseudo/agora-ds/styles.css';
+import { Button, Chip, Text } from '@votre-pseudo/agora-ds';
+
+export function Evenement() {
+  return (
+    <article>
+      <Text as="h2" variant="heading-md">
+        Conférence design system
+      </Text>
+      <Chip status="success">Places disponibles</Chip>
+      <Button>S'inscrire</Button>
+    </article>
+  );
+}
+```
+
+Sans React, le CSS seul suffit : les classes s'utilisent directement en HTML.
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@votre-pseudo/agora-ds/dist/styles.css" />
+<button type="button" class="ds-button ds-button--primary ds-button--md">S'inscrire</button>
+```
+
+## Thème sombre
+
+Ajoutez `data-theme="dark"` sur la balise `<html>`, ou laissez le navigateur suivre la préférence
+de l'utilisateur. Dans Storybook, utilisez le bouton de thème de la barre d'outils.
+
+## Organisation
+
+| Dossier           | Contenu                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| `tokens/`         | Les design tokens au format W3C DTCG (source de vérité)                |
+| `src/styles/`     | Le CSS généré à partir des tokens et les styles de base                |
+| `src/components/` | Un dossier par composant : `.tsx`, `.css`, `.stories.tsx`, `.test.tsx` |
+| `docs/`           | Les énoncés des TP                                                     |

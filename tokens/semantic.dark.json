@@ -1,0 +1,47 @@
+{
+  "color": {
+    "$type": "color",
+    "background": {
+      "$description": "Fonds (thème sombre)",
+      "default": { "$value": "{color.neutral.1000}" },
+      "subtle": { "$value": "{color.neutral.900}" },
+      "muted": { "$value": "{color.neutral.800}" },
+      "inverse": { "$value": "{color.neutral.50}" },
+      "brand": { "$value": "{color.violet.400}" },
+      "brand-hover": { "$value": "{color.violet.300}" },
+      "brand-active": { "$value": "{color.violet.200}" },
+      "brand-subtle": { "$value": "{color.violet.900}" },
+      "danger": { "$value": "{color.red.400}" },
+      "danger-hover": { "$value": "{color.red.300}" },
+      "info-subtle": { "$value": "{color.blue.900}" },
+      "success-subtle": { "$value": "{color.green.900}" },
+      "warning-subtle": { "$value": "{color.amber.900}" },
+      "danger-subtle": { "$value": "{color.red.900}" },
+      "disabled": { "$value": "{color.neutral.800}" }
+    },
+    "text": {
+      "$description": "Textes et icônes (thème sombre)",
+      "default": { "$value": "{color.neutral.50}" },
+      "subtle": { "$value": "{color.neutral.300}" },
+      "disabled": { "$value": "{color.neutral.600}" },
+      "inverse": { "$value": "{color.neutral.900}" },
+      "on-brand": { "$value": "{color.neutral.1000}" },
+      "brand": { "$value": "{color.violet.300}" },
+      "info": { "$value": "{color.blue.200}" },
+      "success": { "$value": "{color.green.200}" },
+      "warning": { "$value": "{color.amber.200}" },
+      "danger": { "$value": "{color.red.200}" }
+    },
+    "border": {
+      "$description": "Bordures et contours (thème sombre)",
+      "default": { "$value": "{color.neutral.700}" },
+      "strong": { "$value": "{color.neutral.400}" },
+      "brand": { "$value": "{color.violet.400}" },
+      "focus": { "$value": "{color.violet.300}" },
+      "info": { "$value": "{color.blue.400}" },
+      "success": { "$value": "{color.green.400}" },
+      "warning": { "$value": "{color.amber.400}" },
+      "danger": { "$value": "{color.red.400}" }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+/* Chip — TODO TP 1, étape 4
+   Reproduisez le chip de la maquette Figma avec les tokens (fonds « -subtle »,
+   textes de statut, rayon « full »…).
+
+   Classes attendues :
+   .ds-chip                                       styles communs
+   .ds-chip--neutral | --info | --success | --warning | --danger */
+.ds-chip {
+  display: inline-flex;
+}
