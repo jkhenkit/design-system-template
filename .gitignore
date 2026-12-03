@@ -1,0 +1,19 @@
+# Dépendances et fichiers construits
+node_modules
+dist
+storybook-static
+coverage
+*.tgz
+
+# Authentification npm locale : ne jamais la publier
+.npmrc
+
+# Journaux
+*.log
+*storybook.log
+
+# Éditeurs et systèmes
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json

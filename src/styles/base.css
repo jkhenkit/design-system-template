@@ -1,0 +1,19 @@
+/**
+ * Styles de base, volontairement minimes.
+ * :where() garde une spécificité nulle : l'application qui utilise le design system
+ * peut tout surcharger sans se battre avec nos sélecteurs.
+ */
+:where(body) {
+  margin: 0;
+  background-color: var(--ds-color-background-default);
+  color: var(--ds-color-text-default);
+  font-family: var(--ds-font-family-base);
+  font-size: var(--ds-font-size-100);
+  line-height: var(--ds-font-line-height-normal);
+}
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}

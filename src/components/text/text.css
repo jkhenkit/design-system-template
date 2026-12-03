@@ -1,0 +1,12 @@
+/* Text — TODO TP 1, étape 4
+   Reproduisez les styles de texte de la maquette Figma avec les tokens font-size,
+   font-weight et font-line-height.
+
+   Classes attendues :
+   .ds-text                                       styles communs (police, marges à zéro)
+   .ds-text--heading-xl | --heading-lg | --heading-md | --heading-sm
+   .ds-text--body-lg | --body-md | --body-sm | --caption
+   .ds-text--tone-default | --tone-subtle | --tone-brand | --tone-success | --tone-warning | --tone-danger */
+.ds-text {
+  margin: 0;
+}
