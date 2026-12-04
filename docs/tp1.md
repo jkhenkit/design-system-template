@@ -134,7 +134,8 @@ Dans l'onglet **Actions** de GitHub, les deux workflows (_Vérifications_ et _St
 ## Étape 7 — Publier la version 0.1.0 sur npm (45 min)
 
 1. Connectez-vous à npm. Une fenêtre du navigateur s'ouvre pour la double authentification (clé
-   d'accès) ; la session dure deux heures.
+   d'accès). La session expire au bout de quelques heures : si npm vous demande de vous
+   reconnecter, relancez `npm login`.
 
    ```bash
    npm login
