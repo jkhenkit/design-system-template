@@ -1,0 +1,5 @@
+/* Switch : uniquement des tokens, aucune valeur en dur.
+   TODO TP 2 : le rail, le curseur, le libellé ; états :checked, :focus-visible, :disabled ; pensez à prefers-reduced-motion. */
+.ds-switch {
+  font-family: var(--ds-font-family-base);
+}

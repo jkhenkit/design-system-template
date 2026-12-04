@@ -9,3 +9,7 @@
 @import url('../components/chip/chip.css');
 @import url('../components/divider/divider.css');
 @import url('../components/text/text.css');
+@import url('../components/text-field/text-field.css');
+@import url('../components/checkbox/checkbox.css');
+@import url('../components/switch/switch.css');
+@import url('../components/alert/alert.css');

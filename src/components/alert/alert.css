@@ -1,0 +1,5 @@
+/* Alert : uniquement des tokens, aucune valeur en dur.
+   TODO TP 2 : le conteneur, le titre, le message, le bouton Fermer ; une variante par statut. */
+.ds-alert {
+  font-family: var(--ds-font-family-base);
+}

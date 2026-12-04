@@ -1,0 +1,5 @@
+/* Checkbox : uniquement des tokens, aucune valeur en dur.
+   TODO TP 2 : la case (appearance: none), la coche, le libellé, l'aide ; états :checked, :focus-visible, :disabled. */
+.ds-checkbox {
+  font-family: var(--ds-font-family-base);
+}
