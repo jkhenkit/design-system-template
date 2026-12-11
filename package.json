@@ -2,6 +2,12 @@
   "name": "@votre-pseudo/agora-ds",
   "version": "0.0.0",
   "description": "Mon design system : tokens, CSS et composants React, documentés avec Storybook.",
+  "author": "Votre Nom",
+  "homepage": "https://votre-compte.github.io/agora-ds/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/votre-compte/agora-ds.git"
+  },
   "license": "MIT",
   "type": "module",
   "files": [
@@ -41,6 +47,7 @@
     "test:watch": "vitest",
     "format": "prettier --write .",
     "check": "npm run lint && npm run lint:css && npm run typecheck && npm run test",
+    "rendu": "node scripts/check-rendu.mjs",
     "prepublishOnly": "npm run check && npm run build"
   },
   "peerDependencies": {
