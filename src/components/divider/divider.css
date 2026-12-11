@@ -1,0 +1,23 @@
+/* Divider — composant d'exemple.
+   Aucune valeur en dur : seulement des tokens (var(--ds-…)). */
+.ds-divider {
+  margin: 0;
+  border: 0;
+  border-block-start: var(--ds-border-width-100) solid var(--ds-color-border-default);
+  inline-size: 100%;
+}
+
+.ds-divider--strong {
+  border-block-start-color: var(--ds-color-border-strong);
+}
+
+.ds-divider--vertical {
+  align-self: stretch;
+  inline-size: auto;
+  border-block-start: 0;
+  border-inline-start: var(--ds-border-width-100) solid var(--ds-color-border-default);
+
+  &.ds-divider--strong {
+    border-inline-start-color: var(--ds-color-border-strong);
+  }
+}

@@ -1,0 +1,11 @@
+/**
+ * Point d'entrée CSS du design system → devient dist/styles.css.
+ * Ordre : tokens, base, puis un fichier par composant.
+ * « npm run generate » ajoute automatiquement les nouveaux composants à la fin.
+ */
+@import url('./tokens.css');
+@import url('./base.css');
+@import url('../components/button/button.css');
+@import url('../components/chip/chip.css');
+@import url('../components/divider/divider.css');
+@import url('../components/text/text.css');

@@ -1,0 +1,25 @@
+# Vérifie le rendu à chaque tag de version (v0.1.0, v0.2.0, v1.0.0…), comme `npm run rendu`.
+# Le résultat s'affiche dans l'onglet Actions, sur la page du workflow « Rendu ».
+name: Rendu
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rendu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run rendu -- --ci

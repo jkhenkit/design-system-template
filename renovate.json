@@ -1,0 +1,9 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": [
+    "En pause pendant le module 2026-2027 : les étudiants gardent les versions du template du 13 janvier 2027.",
+    "À réactiver après la séance 4 : retirer la ligne « enabled »."
+  ],
+  "extends": ["config:recommended"],
+  "enabled": false
+}
