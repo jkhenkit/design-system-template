@@ -19,12 +19,13 @@ et utilisés dans une vraie application.
 
 Avant le premier cours, suivez la **notice de préparation du poste** (Node.js, Git, comptes GitHub et npm).
 
-1. Sur GitHub, cliquez sur **Use this template → Create a new repository** (dépôt public, à votre nom).
+1. Sur GitHub, cliquez sur **Use this template → Create a new repository** : nommez le dépôt
+   `agora-ds`, en public, à votre nom.
 2. Clonez **votre** dépôt puis installez les dépendances :
 
    ```bash
-   git clone https://github.com/<votre-compte>/<votre-depot>.git
-   cd <votre-depot>
+   git clone https://github.com/<votre-compte>/agora-ds.git
+   cd agora-ds
    npm install
    ```
 
@@ -34,23 +35,25 @@ Avant le premier cours, suivez la **notice de préparation du poste** (Node.js, 
    npm run storybook
    ```
 
-4. Ouvrez l'énoncé du TP : [docs/tp1.md](docs/tp1.md).
+4. Ouvrez l'énoncé du TP : [docs/tp1.md](docs/tp1.md). Le guide
+   [Git et npm, pas à pas](docs/guide-git-npm.md) détaille chaque commande.
 
 > Au début, `npm run test` affiche des tests en rouge : ils décrivent les composants que vous
 > devez coder. Votre objectif est de les faire passer au vert.
 
 ## Commandes
 
-| Commande                    | Rôle                                                                    |
-| --------------------------- | ----------------------------------------------------------------------- |
-| `npm run storybook`         | Lance Storybook en local (régénère d'abord les tokens)                  |
-| `npm run tokens`            | Transforme `tokens/*.json` en variables CSS (`src/styles/tokens.css`)   |
-| `npm run generate -- <nom>` | Crée un nouveau composant (ex. `npm run generate -- text-field`)        |
-| `npm run test:watch`        | Relance les tests à chaque sauvegarde                                   |
-| `npm run check`             | Lint JS, lint CSS, types et tests : tout doit être vert avant de rendre |
-| `npm run build`             | Construit le package dans `dist/`                                       |
-| `npm run build-storybook`   | Construit le Storybook statique dans `storybook-static/`                |
-| `npm run format`            | Met en forme le code avec Prettier                                      |
+| Commande                    | Rôle                                                                      |
+| --------------------------- | ------------------------------------------------------------------------- |
+| `npm run storybook`         | Lance Storybook en local (régénère d'abord les tokens)                    |
+| `npm run tokens`            | Transforme `tokens/*.json` en variables CSS (`src/styles/tokens.css`)     |
+| `npm run generate -- <nom>` | Crée un nouveau composant (ex. `npm run generate -- text-field`)          |
+| `npm run test:watch`        | Relance les tests à chaque sauvegarde                                     |
+| `npm run check`             | Lint JS, lint CSS, types et tests : tout doit être vert avant de rendre   |
+| `npm run build`             | Construit le package dans `dist/`                                         |
+| `npm run build-storybook`   | Construit le Storybook statique dans `storybook-static/`                  |
+| `npm run format`            | Met en forme le code avec Prettier                                        |
+| `npm run rendu`             | Vérifie votre rendu : version, tag, publication, `RENDU.md`, check, build |
 
 ## Organisation
 
@@ -71,7 +74,9 @@ src/
       index.ts              Ce que le dossier exporte
     button/ chip/ text/     À compléter pendant le TP 1
   docs/                     Pages de documentation Storybook
-docs/                       Énoncés des TP
+docs/                       Énoncés des TP, guide Git et npm, inventaire de la maquette
+.github/                    Vérifications, Storybook en ligne, contrôle du rendu, modèle de PR
+RENDU.md                    Votre fiche de rendu, à compléter avant chaque version
 ```
 
 ## Règles du design system
@@ -81,6 +86,20 @@ docs/                       Énoncés des TP
 - **Classes préfixées** au format `ds-bloc__element--modificateur` (ex. `ds-button--primary`).
 - **HTML natif d'abord** : un bouton est un `<button>`, un séparateur est un `<hr>`.
 - **Accessibilité** : chaque story est contrôlée par l'onglet _Accessibility_ de Storybook.
+
+## Rendre son travail
+
+Chaque rendu est une version publiée sur npm et marquée par un tag Git : `v0.1.x` pour le TP 1,
+`v0.2.x` pour le TP 2, `v1.x` pour le projet final. Avant chaque heure limite :
+
+1. complétez `RENDU.md`, puis committez-le ;
+2. créez la version (`npm version`), publiez-la (`npm publish`), puis poussez-la avec son tag
+   (`git push --follow-tags`) ;
+3. lancez `npm run rendu` : aucune ligne ne doit commencer par ❌.
+
+Les messages de commit suivent la convention `type(portée): description`, par exemple
+`feat(button): ajouter la variante danger`. Tout est détaillé dans le guide
+[Git et npm, pas à pas](docs/guide-git-npm.md).
 
 ## Utiliser le package
 
