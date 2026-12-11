@@ -10,3 +10,7 @@ export * from './components/button';
 export * from './components/chip';
 export * from './components/divider';
 export * from './components/text';
+export * from './components/text-field';
+export * from './components/checkbox';
+export * from './components/switch';
+export * from './components/alert';

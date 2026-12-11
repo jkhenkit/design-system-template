@@ -1,0 +1,5 @@
+/* TextField : uniquement des tokens, aucune valeur en dur.
+   TODO TP 2 : le conteneur, le libellé, le champ, l'aide et l'erreur ; états :hover, :focus-visible, :disabled et invalide. */
+.ds-text-field {
+  font-family: var(--ds-font-family-base);
+}
