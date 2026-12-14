@@ -29,9 +29,10 @@
 
 Si vous l'avez fait en cours, vérifiez simplement que tout fonctionne.
 
-1. **Inscrivez-vous au module**, une seule fois : le formulaire d'inscription est donné en séance 1
-   et sur la [page de l'atelier](https://jkhenkit.github.io/design-system-workshop/). Il demande votre
-   nom, votre numéro d'étudiant, votre compte GitHub et votre pseudo npm.
+1. **Inscrivez-vous au module**, une seule fois, dans l'activité « Inscription au module » de
+   l'[espace eLearning du module](https://elearning.univ-eiffel.fr/course/view.php?id=18419) :
+   indiquez vos noms d'utilisateur GitHub et npm. Votre nom et votre numéro d'étudiant viennent de
+   votre compte universitaire.
 2. Ouvrez le [template](https://github.com/jkhenkit/design-system-template), cliquez sur
    **Use this template → Create a new repository**. Nom : **`agora-ds`**, visibilité **Public**,
    propriétaire : votre compte.
