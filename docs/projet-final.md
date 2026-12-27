@@ -117,9 +117,46 @@ Il s'active avec `data-theme` et apparaît dans le sélecteur de thème de Story
 
 ### 4. La version 1.0.0
 
-Publiée sur npm avec `npm version major`
-([guide, section 6](guide-git-npm.md#6-publier-une-version--le-tag-et-npm)). Si vous avez cassé une
-API depuis la 0.2.0, le CHANGELOG explique comment migrer.
+Publiée sur npm. `main` est protégée : le commit de version passe donc lui aussi par une pull request,
+et le tag se pose **après** la fusion. N'utilisez pas `npm version major` seul, comme aux TP : GitHub
+refuserait son commit sur `main`.
+
+1. **Préparez la version sur une branche.** Complétez d'abord `CHANGELOG.md` (section `[1.0.0]`),
+   `RENDU.md` et la note de conception, puis :
+
+   ```bash
+   git switch main
+   git pull
+   git switch -c chore/version-1.0.0
+   git add .
+   git commit -m "docs: préparer la 1.0.0"
+   npm version major --no-git-tag-version
+   git add package.json package-lock.json
+   git commit -m "chore: passer en version 1.0.0"
+   git push -u origin chore/version-1.0.0
+   ```
+
+   `--no-git-tag-version` change seulement le numéro de version, sans créer de commit ni de tag.
+
+2. **Ouvrez la pull request**, faites-la approuver, puis fusionnez-la (**Squash and merge**).
+
+3. **Le propriétaire publie depuis `main` à jour**, puis pose le tag et le pousse :
+
+   ```bash
+   git switch main
+   git pull
+   npm run check
+   npm run build
+   npm pack --dry-run
+   npm whoami
+   npm publish
+   git tag -a v1.0.0 -m "1.0.0"
+   git push origin v1.0.0
+   npm run rendu
+   ```
+
+Pour un correctif, reprenez les mêmes étapes avec `npm version patch --no-git-tag-version` et le tag
+`v1.0.1`. Si vous avez cassé une API depuis la 0.2.0, le CHANGELOG explique comment migrer.
 
 ### 5. La page Agenda
 
@@ -166,7 +203,7 @@ son `agora-app`.
 | **Dernière vérification**     | `npm run rendu` : aucune ligne ❌                                                                                              |
 
 La documentation, `CONTRIBUTING.md`, `CHANGELOG.md` et `docs/note-de-conception.md` font partie de la
-version taguée : committez-les avant `npm version major`. Les dates prises en compte sont celles de
+version taguée : committez-les avant de publier (livrable 4). Les dates prises en compte sont celles de
 GitHub et de npm ; ce qui est poussé après l'heure limite n'est pas pris en compte.
 
 ## Assistants IA

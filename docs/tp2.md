@@ -26,7 +26,8 @@
 
 ## Étape 0 — Récupérer le kit du TP 2 (30 min)
 
-Le kit contient les squelettes des quatre composants, leurs **tests de contrat** et ce sujet.
+Le kit contient les squelettes des quatre composants, leurs **tests de contrat**, ce sujet et celui
+du [projet final](projet-final.md).
 
 1. Partez d'un `main` à jour, sans modification en cours : `git status` doit répondre « nothing to
    commit ».
@@ -51,7 +52,7 @@ Le kit contient les squelettes des quatre composants, leurs **tests de contrat**
    ```bash
    git remote add template https://github.com/jkhenkit/design-system-template.git
    git fetch template tp2
-   git checkout template/tp2 -- src/components/text-field src/components/checkbox src/components/switch src/components/alert src/patterns docs/tp2.md
+   git checkout template/tp2 -- src/components/text-field src/components/checkbox src/components/switch src/components/alert src/patterns docs/tp2.md docs/projet-final.md
    ```
 
 4. Lancez `npm run test` : les tests du TP 1 passent, ceux des quatre nouveaux composants échouent.
