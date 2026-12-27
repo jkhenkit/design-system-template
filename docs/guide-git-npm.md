@@ -283,7 +283,7 @@ pose le tag sur ce commit. Suivez ces étapes dans l'ordre :
    ```
 
    Si `npm whoami` n'affiche pas votre pseudo, lancez `npm login` avant `npm publish`. npm vous
-   demande de valider la publication avec votre clé d'accès.
+   demande de valider la publication avec votre clé de sécurité.
 
 7. **Envoyez le commit et le tag sur GitHub :**
 
