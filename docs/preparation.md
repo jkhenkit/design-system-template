@@ -1,6 +1,6 @@
 # Préparer son poste — module Design System
 
-BUT3 MMI · IUT de Champs-sur-Marne · Julien Khenkitisak
+BUT3 MMI · IUT de Marne-la-Vallée, Université Gustave Eiffel · Julien Khenkitisak
 
 ## En bref
 
