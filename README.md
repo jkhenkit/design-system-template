@@ -1,6 +1,6 @@
 # Agora DS — template de design system
 
-Point de départ du module **Design System** (BUT MMI, IUT de Champs-sur-Marne).
+Point de départ du module **Design System** (BUT MMI, IUT de Marne-la-Vallée, Université Gustave Eiffel).
 Vous allez construire le design system de **Agora**, l'agenda des événements du campus :
 des **tokens** jusqu'aux **composants React**, documentés dans **Storybook**, publiés sur **npm**
 et utilisés dans une vraie application.

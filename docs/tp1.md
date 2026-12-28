@@ -4,7 +4,7 @@
 | ----------------------- | ---------------------------------------------------------------------------------- |
 | **Rendu**               | **mardi 23 mars 2027 à 23 h 59**, la veille de la séance 2                         |
 | **Modalité**            | individuel                                                                         |
-| **Temps estimé**        | 10 à 12 heures, à répartir sur plusieurs semaines                                  |
+| **Temps estimé**        | 12 à 13 heures, à répartir sur plusieurs semaines                                  |
 | **Maquette**            | [Figma — Agora](https://www.figma.com/design/5c44d5hwQoM2AZDqHAXRkQ/Design-System) |
 | **Application de test** | [design-system-starter](https://github.com/jkhenkit/design-system-starter)         |
 | **Aide**                | [Git et npm, pas à pas](guide-git-npm.md)                                          |
@@ -27,7 +27,8 @@
 
 ## Étape 0 — Créer votre dépôt (30 min)
 
-Si vous l'avez fait en cours, vérifiez simplement que tout fonctionne.
+À faire chez vous, dans la semaine qui suit la séance 1. Si votre inscription est déjà faite, passez au
+point 2.
 
 1. **Inscrivez-vous au module**, une seule fois, dans l'activité « Inscription au module » de
    l'[espace eLearning du module](https://elearning.univ-eiffel.fr/course/view.php?id=18419) :
@@ -219,7 +220,7 @@ commande et chaque problème possible sont détaillés dans le
    ```
 
    `publishConfig.access` vaut déjà `public` dans `package.json` : votre package `@pseudo/…` sera
-   visible de tous. npm vous demande de valider la publication avec votre clé d'accès.
+   visible de tous. npm vous demande de valider la publication avec votre clé de sécurité.
 
 6. **Poussez le commit et le tag :**
 
