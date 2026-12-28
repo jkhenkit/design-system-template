@@ -82,8 +82,22 @@ point 2.
 
 ## Étape 2 — Faire l'inventaire de la maquette (1 h 30)
 
-Ouvrez la maquette Figma. En **Dev Mode**, cliquez sur un élément : le nom des variables affiché
-est exactement celui des tokens du code, par exemple `var(--ds-color-background-brand)`.
+Ouvrez la [maquette Figma](https://www.figma.com/design/5c44d5hwQoM2AZDqHAXRkQ/Design-System) et
+connectez-vous à votre compte. Un compte gratuit suffit : le Dev Mode n'est pas nécessaire.
+
+1. Ouvrez la page **Composants**. Dans la liste des calques, à gauche, dépliez **Button**, puis cliquez
+   sur une variante, par exemple `primary, md, default`.
+2. À droite, l'onglet **Properties** affiche les variables utilisées : `background/brand` pour le
+   fond, `spacing/100` pour les marges intérieures à gauche et à droite.
+3. Retrouvez le token du code : même nom, avec un préfixe et des tirets.
+
+   | Dans Figma                                      | Dans le code                                                   |
+   | ----------------------------------------------- | -------------------------------------------------------------- |
+   | Une couleur : `background/brand`                | `--ds-color-` puis le nom : `--ds-color-background-brand`      |
+   | Une dimension : `spacing/100`, `font-size/112`… | `--ds-` puis le nom : `--ds-spacing-100`, `--ds-font-size-112` |
+
+La page **Fondations** affiche le nom CSS de chaque couleur, taille de texte et espacement : servez-vous-en
+pour vérifier.
 
 Complétez le fichier [`docs/inventaire.md`](inventaire.md) :
 

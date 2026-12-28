@@ -1,6 +1,6 @@
 # Inventaire de la maquette Agora
 
-> TP 1, étape 2. Complétez ce fichier en explorant la maquette Figma en **Dev Mode**.
+> TP 1, étape 2. Complétez ce fichier en explorant la maquette Figma, avec l'onglet **Properties**.
 > Nom : …
 
 ## 1. Fondations
